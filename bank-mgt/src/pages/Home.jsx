@@ -1,11 +1,11 @@
 import React from 'react'
 
-const Github = () => {
+const Home = () => {
   return (
     <div>
-      Github
+      Home
     </div>
   )
 }
 
-export default Github
+export default Home

@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    height: 50px;
+    width: 100%;
+    background-color: crimson;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    color: aliceblue;
+}
+
+.nav .logo{
+    flex-basis: 15%;
+}
+.nav .menu{
+    height: 50px;
+    flex-basis: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.menu a{
+    text-decoration: none;
+    color: beige;
+}
+.menu a:hover{
+    border-bottom: 1px solid aliceblue;
+}

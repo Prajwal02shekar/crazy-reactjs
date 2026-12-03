@@ -1,42 +1,42 @@
 import React from 'react'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import Layout from './Layout'
-import Home from './pages/Home'
-import Products from './pages/Products'
+import HomePage from './pages/HomePage'
 import Users from './pages/Users'
-import Github from './pages/Github'
+import GitUsers from './pages/GitUsers'
+import Products from './pages/Products'
 import Login from './pages/Login'
 import Register from './pages/Register'
 
 const App = () => {
     let router = createBrowserRouter([
         {
-            path: "/",
+            path: '/',
             element: <Layout />,
             children: [
                 {
-                    path: "/",
-                    element: <Home />,
+                    path: '/',
+                    element: < HomePage />,
                 },
                 {
-                    path:'/products',
-                    element:<Products/>
-                },
-                 {
-                    path: "/users",
-                    element: <Users />,
+                    path: '/users',
+                    element: <Users />
                 },
                 {
-                    path:'/gitusers',
-                    element:<Github/>
-                },
-                 {
-                    path: "/login",
-                    element: <Login />,
+                    path: '/gitusers',
+                    element: < GitUsers />,
                 },
                 {
-                    path:'/register',
-                    element:<Register/>
+                    path: '/products',
+                    element: <Products />
+                },
+                {
+                    path: '/login',
+                    element: < Login />,
+                },
+                {
+                    path: '/register',
+                    element: <Register />
                 }
             ]
         }

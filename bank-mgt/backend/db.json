@@ -1,0 +1,23 @@
+{
+  "bank": [
+    {
+      "accountName": "Chetan S",
+      "accountType": "Current",
+      "accountBalance": "500000",
+      "id": "1RiYPI_ssDg"
+    },
+    {
+      "accountName": "Yashwanth",
+      "accountType": "Credit",
+      "accountBalance": "200000",
+      "id": "w4-O1uTeoXg"
+    },
+    {
+      "accountName": "Pavan",
+      "accountType": "Current",
+      "accountBalance": "500",
+      "id": "yAowmoloIhk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

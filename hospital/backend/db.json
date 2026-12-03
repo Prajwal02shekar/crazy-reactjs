@@ -1,0 +1,21 @@
+{
+  "patientRecords": [
+    {
+      "patientName": "Keyboard",
+      "age": "10",
+      "phNum": "9874563210",
+      "gender": "male",
+      "reason": "go and work properly",
+      "id": "_J1mBo7iEKA"
+    },
+    {
+      "patientName": "Moniter",
+      "age": "20",
+      "phNum": "1234567890",
+      "gender": "male",
+      "reason": "Not Good",
+      "id": "eItRvgBj-Pg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

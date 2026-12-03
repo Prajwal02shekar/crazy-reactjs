@@ -14,8 +14,6 @@ const Navbar = () => {
         <NavLink to='/gitusers'>Git Hub Users</NavLink>
         <NavLink to='/login'>Login</NavLink>
         <NavLink to='/register'>Register</NavLink>
-
-
     </aside>
    </nav>
   )
